@@ -1,0 +1,16 @@
+.vs/
+bin/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+TestResults/
+artifacts/
+packages/
+Thumbs.db
